@@ -9,8 +9,6 @@ Welcome to the RageType wiki! Here you'll find everything you need to get starte
 - **[Dashboard Guide](Dashboard-Guide.md)** — Using the web dashboard to manage sounds
 - **[System Tray Mode](System-Tray-Mode.md)** — Running RageType without a terminal
 - **[Building from Source](Building-from-Source.md)** — Creating standalone executables
-- **[Security & Privacy](Security-and-Privacy.md)** — How RageType handles your data
-- **[FAQ](FAQ.md)** — Frequently asked questions
 
 ## Quick Links
 
